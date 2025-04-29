@@ -24,11 +24,11 @@ export const colors = {
 ### 1. Название главного фрейма
 
 Для того чтобы найти элементы в фигме, необходимо привязываться к названию главного фрейма¹. Это
-название будет служить в качестве ID, с помощью которого получим все элементы находящиеся внутри этого фрейма.
+название будет служить в качестве ID, с помощью которого получим все элементы, находящиеся внутри этого фрейма.
 
 ### Что нужно сделать?
 
-Необходимо в самой фигме назвать главный фрейм¹ `Generator/Component`, где `Component` это например кнопка `Generator/Button` или инпут `Generator/Input`, либо можно использовать другие доступные патерны из списка [github](https://github.com/atls/figma/blob/04d6ce09c7ce8eea7aec2625c112e8ed94473ddd/theme/theme-colors-generator/src/constants.ts#L11)
+Необходимо в самой фигме назвать главный фрейм¹ `Generator/Component`, где `Component` - это, например, кнопка `Generator/Button` или инпут `Generator/Input`, либо можно использовать другие доступные паттерны из списка [github](https://github.com/atls/figma/blob/04d6ce09c7ce8eea7aec2625c112e8ed94473ddd/theme/theme-colors-generator/src/constants.ts#L11)
 
 <details>
 <summary>Пример: главный фрейм¹</summary>
@@ -86,12 +86,12 @@ export const colors = {
 
 </details>
 
-Чтобы создать структуру с `Button` или `Input` компонентами, элемент должен иметь тип `Instanse` и в название указано имя компонента:
+Чтобы создать структуру с `Button` или `Input` компонентами, элемент должен иметь тип `Instanсe` и в название указано имя компонента:
 
 <details>
 <summary>Пример</summary>
 
-Здесь ссылаются на `Instanse` кнопки с названием `Pattern/Button`
+Здесь ссылаются на `Instanсe` кнопки с названием `Pattern/Button`
 
 ![image](https://github.com/user-attachments/assets/9c089fee-c9d0-4bda-b44b-8aecc6b9b25b)
 
